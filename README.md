@@ -1,0 +1,1 @@
+# mini-karina-vk-bot
